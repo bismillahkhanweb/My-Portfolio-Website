@@ -11,3 +11,8 @@
 .animate-fadeIn {
   animation: fadeIn 1s ease-in-out;
 }
+
+img[alt="Profile"] {
+  object-fit: cover;
+  border-radius: 50%;
+}
